@@ -68,8 +68,8 @@
         rdfs:comment "Each stream element corresponds to information from one weather station at a given time OR to a weather station-independent piece of information (e.g., time annotation)."@en
     ] ;
     rb:conformsToRdf11 true ;
-    rb:conformsToRdfStarDraft_20211217 true ;
+    rb:conformsToRdf12 true ;
     rb:usesGeneralizedRdfDatasets false ;
     rb:usesGeneralizedTriples false ;
-    rb:usesRdfStar false ;
+    rb:usesTripleTerms false ;
 .
